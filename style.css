@@ -1,26 +1,47 @@
 * {margin: 0%;
 padding: 0.2%;
 box-sizing: border-box;
+}
+
+.html{
+    font-size: 16px;
+}
+
+.topy{
+    display: inline-block;
+    width: 1350px;
+    height: 600px;
+
 
 }
 
 
+div{
+
+    display: flex;
+    justify-content: flex-end;
+    max-width: 150%;
+}
+
+
 header{
+   
     text-align: center;
     color: #0f0900;
-    font-size: medium;
+    font-size: 2 rem;
     font-style: oblique;
     text-decoration: wavy;
     
-
 }
 .about{
     margin: 16px;
 }
 
 h3{
+     clamp(1.75rem, 5vw, 3rem)
     margin: 20px;
     color: rgb(41, 41, 0);
+    font-size: 1.75rem;
 }
 .one{
     font-size: 20px;
@@ -42,14 +63,18 @@ body{
 }
 .offer{
     margin: 40px;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bolder;
     font-style: oblique;
+    margin-bottom: 0.5rem;
+    
 
 }
 .offer1{
     margin-left: 30 px;
-    text: align 30px;;
+    margin: bottom 0.5 rem;
+    height: 2%
+
 }
 
 .cards {
@@ -59,9 +84,12 @@ body{
   align-items: stretch;
   gap: 20px;
   flex-wrap: wrap;
+  
 }
 
 .photo{
+    aspect-ratio: 16 / 9
+    object fit : cover
     display: flex;
     gap: 20px;
     justify-content: center;
@@ -70,7 +98,11 @@ body{
   flex-basis: 220px;
   align-self: center;
   order: -1;
+  border: 2px solid black;
+  
+  
 }
+
 .sale{
  font-weight: bolder;
 color: red;
@@ -82,22 +114,28 @@ sale1{
 }
 
 .call{
+    font-size: max(1rem, 1.1vw)
     background-color: blueviolet;
     border-radius: 20px;
     color: blue;
     font-weight: bolder;
+    
 }
 .location{
+    position:fixed; left: 20px; top:20px;
     background-color: red;
     border-radius: 20px;
     color: blue;
     font-weight: bolder;
+    
 }
 .register{
-    background-color: rgb(196, 182, 209);
-    border-radius: 20px;
+    font-size: max(1rem, 1.1vw)
+    background-color: rgb(119, 27, 204);
+    border-radius: 50px;
     color: blanchedalmond;
     font-weight: bolder;
+    
     
 }
 .login{
@@ -105,3 +143,93 @@ sale1{
     border-radius: 20px;
     display: inline-block;
     font-weight: bolder;
+    
+}
+    
+    main{
+        margin: bottom 10px;
+        margin: top 5em;
+    }
+
+
+.offer{
+    font-size: 1rem;
+    padding: 0.6em 1.2em;
+    
+}
+
+.viber{
+    background-color: purple;
+    font-size: 100%;
+    border-radius: 50rem;
+    font-weight: bold;
+    
+}
+.whatsapp{
+    background-color: green;
+    font-size: 100%; 
+    font-weight: bold;    
+   border-radius: 50rem;
+}
+   
+   .call{
+    position: fixed;right: 20px; bottom: 20px;
+    background-color: aqua;
+     font-size: 100%;    
+     font-weight: bold;  
+     border-radius: 50rem;
+   }
+   .cart{
+     position: absolute;
+    top: 12px;
+     right: 12px;
+    background-color: rgb(235, 182, 8);
+    font-size: 100%;
+    border-radius: 100rem;
+    font-weight: bold;
+   }
+   .log{   position: absolute;               
+          top: 12px;                         
+           right: 80px;                      
+          background-color: rgb(235, 182, 8);
+          font-size: 100%;                   
+          border-radius: 100rem;                       
+          font-weight: bold;                 
+         }                                   
+   .lang{   position: absolute;               
+           top: 12px;                         
+            right: 140px;                      
+           background-color: rgb(235, 182, 8);
+           font-size: 100%;                   
+           border-radius: 100rem;             
+           font-weight: bold;                 
+          }                                   
+
+.card2{
+display: block;
+height: ;
+width: 300px;
+font-size: larger;
+background-color: rgb(133, 228, 109);
+border-radius: 12px;
+padding:5px;
+
+
+}
+   
+article{
+padding: 20px;
+border: 2px solid black;
+border-radius: 20px;
+background-color: rgb(192, 124, 23);
+
+}
+@media screen and (min-width :500px) and (max-width:800px)
+{
+    
+}
+
+
+
+
+
